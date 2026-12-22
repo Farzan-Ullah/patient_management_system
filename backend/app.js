@@ -16,7 +16,7 @@ app.use(helmet());
 
 app.use(cors({
     // origin: "http://localhost:5173"
-    origin:"https://patient-management-system-tau-bice.vercel.app/"
+    origin: "https://patient-management-system-tau-bice.vercel.app"
 }));
 
 app.use(express.json({ limit: "10kb" }));
